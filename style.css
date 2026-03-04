@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+}
+
+.container {
+    width: 100%;
+    padding: 20px;
+}
+
+.card {
+    max-width: 550px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    text-align: center;
+    color: white;
+}
+
+.subtitle {
+    margin-bottom: 25px;
+    opacity: 0.9;
+}
+
+.tabs {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.tabs button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    background: rgba(255,255,255,0.2);
+    color: white;
+    font-weight: bold;
+}
+
+.tabs .active {
+    background: white;
+    color: #4e73df;
+}
+
+.calendar-section input {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 10px;
+    border: none;
+}
+
+.hidden {
+    display: none;
+}
+
+.calculate-btn {
+    margin-top: 15px;
+    padding: 12px;
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+    background: white;
+    color: #4e73df;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.result {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    gap: 10px;
+}
+
+.box {
+    flex: 1;
+    padding: 20px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 15px;
+}
+
+.box span {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.error {
+    margin-top: 15px;
+    color: #ffdddd;
+}
+
+@media(max-width:500px){
+    .result { flex-direction: column; }
+}

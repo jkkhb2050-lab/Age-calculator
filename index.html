@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dual Calendar Age Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>Age Calculator</h1>
+        <p class="subtitle">Age Calculator - پیدا کردن سن و سال</p>
+
+        <div class="tabs">
+            <button class="active" onclick="switchTab('gregorian')">Gregorian</button>
+            <button onclick="switchTab('shamsi')">شمسی</button>
+        </div>
+
+        <!-- Gregorian -->
+        <div id="gregorian" class="calendar-section">
+            <input type="date" id="gregorianDate">
+        </div>
+
+        <!-- Shamsi -->
+        <div id="shamsi" class="calendar-section hidden">
+            <input type="number" id="shYear" placeholder="Year (e.g. 1385)">
+            <input type="number" id="shMonth" placeholder="Month (1-12)">
+            <input type="number" id="shDay" placeholder="Day (1-31)">
+        </div>
+
+        <button class="calculate-btn" onclick="handleCalculation()">Calculate Age</button>
+
+        <div class="result">
+            <div class="box"><span id="years">--</span><p>Years</p></div>
+            <div class="box"><span id="months">--</span><p>Months</p></div>
+            <div class="box"><span id="days">--</span><p>Days</p></div>
+        </div>
+
+        <p class="error" id="error"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
